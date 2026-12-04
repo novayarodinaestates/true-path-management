@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /imagecheck.html
+
+Sitemap: https://www.truepathmanagement.com/sitemap.xml
