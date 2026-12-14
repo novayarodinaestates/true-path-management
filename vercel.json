@@ -2,11 +2,6 @@
   "cleanUrls": true,
   "redirects": [
     {
-      "source": "/((?!maintenance|images/).*)",
-      "destination": "/maintenance",
-      "permanent": false
-    },
-    {
       "source": "/partners",
       "destination": "/collaborations",
       "permanent": true
