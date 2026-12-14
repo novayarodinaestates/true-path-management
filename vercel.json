@@ -1,15 +1,45 @@
 {
   "cleanUrls": true,
   "redirects": [
-    { "source": "/partners", "destination": "/collaborations", "permanent": true }
+    {
+      "source": "/((?!maintenance|images/).*)",
+      "destination": "/maintenance",
+      "permanent": false
+    },
+    {
+      "source": "/partners",
+      "destination": "/collaborations",
+      "permanent": true
+    }
   ],
   "rewrites": [
-    { "source": "/services", "destination": "/" },
-    { "source": "/athletes", "destination": "/" },
-    { "source": "/work", "destination": "/" },
-    { "source": "/testimonials", "destination": "/" },
-    { "source": "/impact", "destination": "/" },
-    { "source": "/gallery", "destination": "/" },
-    { "source": "/collaborations", "destination": "/" }
+    {
+      "source": "/services",
+      "destination": "/"
+    },
+    {
+      "source": "/athletes",
+      "destination": "/"
+    },
+    {
+      "source": "/work",
+      "destination": "/"
+    },
+    {
+      "source": "/testimonials",
+      "destination": "/"
+    },
+    {
+      "source": "/impact",
+      "destination": "/"
+    },
+    {
+      "source": "/gallery",
+      "destination": "/"
+    },
+    {
+      "source": "/collaborations",
+      "destination": "/"
+    }
   ]
 }
